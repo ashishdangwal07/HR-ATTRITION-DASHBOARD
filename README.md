@@ -1,46 +1,36 @@
 # HR Attrition Dashboard
 
-## Executive Summary
-This repository presents a professional HR attrition analysis based on 1,470 employee records. The project identifies the primary drivers of employee turnover and translates the findings into clear, business-ready insights for HR and leadership teams.
+Analysis of 1,470 employee records to figure out why people actually leave — which departments, which roles, and what factors correlate with turnover.
 
-## Why This Project Matters
-Attrition affects workforce stability, recruiting cost, and team performance. This analysis explores department-level risk, role-specific turnover, compensation patterns, and workload-related factors to support stronger retention strategies.
+## Why I built this
 
-## Key Insights
-- Overall attrition rate: 16.1%
-- Highest-risk department: Sales at approximately 20.6%
-- Elevated turnover also appears in Human Resources at about 19.0%
-- Research & Development remains comparatively more stable at about 13.8%
-- Employees who leave earn less on average than those who stay
-- Overtime is strongly associated with higher turnover risk
+Attrition is expensive. Every person who leaves means recruiting cost, lost institutional knowledge, and a gap someone else has to cover. I wanted to see what the data actually says instead of relying on gut feeling.
 
-## What’s Included
-- Raw employee dataset for analysis
-- Cleaned Excel workbook for structured review
-- Power BI dashboard package for visualization
-- Executive summary for business stakeholders
+## What I found
 
-## Repository Files
-- [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md) — concise executive summary of the analysis
-- [HR_CLEANED_DATA.xlsx](HR_CLEANED_DATA.xlsx) — cleaned Excel workbook
-- [HR_Attrition_Dashboard_pbix.zip](HR_Attrition_Dashboard_pbix.zip) — Power BI dashboard file
-- [WA_Fn-UseC_-HR-Employee-Attrition.csv](WA_Fn-UseC_-HR-Employee-Attrition.csv) — raw dataset
+- Overall attrition: 16.1%
+- Sales has the highest turnover, ~20.6%
+- HR isn't far behind at ~19.0%
+- R&D is the most stable department, ~13.8%
+- People who leave tend to earn less than people who stay
+- Overtime shows up as one of the strongest predictors of who leaves
 
-## Recommended Actions
-1. Review compensation and retention practices in Sales and HR.
-2. Reduce excessive overtime in high-risk teams.
-3. Investigate role-specific turnover concerns, especially for Sales Representatives and Laboratory Technicians.
-4. Monitor attrition trends regularly using the dashboard to evaluate progress.
+## What's in this repo
 
-## Tools and Workflow
-- Data preparation and exploratory analysis
-- Excel-based cleaning and review
-- Power BI for dashboard visualization
-- Markdown documentation for clear project communication
+- `WA_Fn-UseC_-HR-Employee-Attrition.csv` — the raw dataset
+- `HR_CLEANED_DATA.xlsx` — cleaned version I worked with in Excel
+- `HR_Attrition_Dashboard_pbix.zip` — the Power BI dashboard
+- `PROJECT_SUMMARY.md` — short write-up for anyone who doesn't want to open the dashboard
 
-## Run the Analysis
-From the project folder, run:
-- `python analysis.py` to generate the summary report
-- `python -m unittest discover -s tests -v` to run the automated checks
+## What I'd actually recommend based on this
 
-The analysis output is written to the outputs folder as a text report.
+1. Look at pay and retention practices in Sales and HR first — that's where the bleeding is worst.
+2. Cut down on overtime in the teams that show it.
+3. Sales Reps and Lab Technicians attrite more than other roles — worth digging into why.
+4. Keep tracking this over time instead of treating it as a one-off report.
+
+## Tools
+
+Excel for cleaning, Power BI for the dashboard, Python for the supporting analysis.
+
+## Running it
