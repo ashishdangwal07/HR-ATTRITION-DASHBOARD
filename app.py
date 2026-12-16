@@ -123,7 +123,7 @@ if "Age" in df.columns:
     df["Age Group"] = pd.cut(
         df["Age"],
         bins=[0, 29, 39, 49, 59, 200],
-        labels=["20–29", "30–39", "40–49", "50–59", "60+"],
+        labels=["18–29", "30–39", "40–49", "50–59", "60+"],
         include_lowest=True,
     )
 
@@ -139,7 +139,7 @@ if "YearsAtCompany" in df.columns:
     df["Tenure Group"] = pd.cut(
         df["YearsAtCompany"],
         bins=[-0.1, 1, 3, 5, 10, float("inf")],
-        labels=["< 1 year", "1–3 years", "3–5 years", "5–10 years", "> 10 years"],
+        labels=["0-1 year", "1–3 years", "3–5 years", "5–10 years", "> 10 years"],
     )
 
 
