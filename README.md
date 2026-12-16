@@ -6,9 +6,7 @@ The repository includes a Python-based attrition analysis, a Streamlit dashboard
 
 ## 📊 Dashboard Preview
 
-![HR Attrition Dashboard](screenshots/dashboard-preview.png)
-
-> The dashboard screenshot file has not been added to the repository yet. Place the final screenshot at screenshots/dashboard-preview.png to complete the preview section.
+https://ashishdangwal07-hr-attrition-dashboard-app-wbew2y.streamlit.app/
 
 ## 🛠️ Tech Stack
 
@@ -45,29 +43,6 @@ Based on the existing dataset and project analysis:
 
 These findings are based on observed patterns in the dataset and should be interpreted as business insights, not proof of causation.
 
-## ▶️ How to Run the Streamlit App
-
-1. Clone the repository:
-
-   git clone https://github.com/ashishdangwal07/HR-ATTRITION-DASHBOARD.git
-
-2. Enter the project directory:
-
-   cd HR-ATTRITION-DASHBOARD
-
-3. Install dependencies:
-
-   python -m pip install -r requirements.txt
-
-4. Run the dashboard:
-
-   python -m streamlit run app.py
-
-5. Open the app in your browser:
-
-   http://localhost:8501
-
-The dashboard data files are included in the repository and are used by the app when available.
 
 ## 📂 Project Structure
 
