@@ -461,7 +461,7 @@ with tab3:
                 show_chart(fig)
 
             st.markdown("### Highest Risk Records")
-            id_cols = [c for c in ["EmployeeNumber", "EmployeeID", "Department", "JobRole", "Attrition"] if c in risk.columns]
+            id_cols = [c for c in ["Age", "MonthlyIncome", "OverTime_Yes", "YearsAtCompany", "Actual_Attrition"] if c in risk.columns]
             show_cols = id_cols + [score_col]
             st.dataframe(
                 risk.sort_values(score_col, ascending=False)[show_cols].head(10),
