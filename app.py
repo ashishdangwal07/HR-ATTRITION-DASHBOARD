@@ -429,7 +429,7 @@ with tab3:
             # Use simple display bands; these are presentation bands, not model labels.
             risk["Risk Band"] = pd.cut(
                 risk[score_col],
-                bins=[-float("inf"), 0.33, 0.66, float("inf")],
+                bins=[-float("inf"), 33, 66, float("inf")],
                 labels=["Low", "Medium", "High"],
             )
 
