@@ -299,7 +299,7 @@ with tab1:
             tenure_df = rate_by(filtered.dropna(subset=["Tenure Group"]), "Tenure Group")
             tenure_df["Tenure Group"] = pd.Categorical(
                 tenure_df["Tenure Group"],
-                categories=["< 1 year", "1–3 years", "3–5 years", "5–10 years", "> 10 years"],
+                categories=["0-1 year", "1–3 years", "3–5 years", "5–10 years", "> 10 years"],
                 ordered=True,
             )
             tenure_df = tenure_df.sort_values("Tenure Group")
