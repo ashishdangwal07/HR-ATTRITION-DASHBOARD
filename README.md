@@ -40,6 +40,8 @@ Based on the existing dataset and project analysis:
 - Sales Representative is the highest-risk job role in the dataset, with an observed attrition rate of about 39.8%.
 - Employees working overtime had a higher observed attrition rate of about 30.5%.
 - Employees with 0-1 year at the company had an observed attrition rate of about 34.9%.
+- Employees aged 18-29 had the highest attrition among age groups, about 27.9%.
+- Groups to review first for retention: employees with 0-1 year tenure, Sales Representatives, and overtime workers.
 - Employees who left had a lower average monthly income (approximately $4,787) than employees who stayed (approximately $6,833).
 
 These findings are based on observed patterns in the dataset and should be interpreted as business insights, not proof of causation.
