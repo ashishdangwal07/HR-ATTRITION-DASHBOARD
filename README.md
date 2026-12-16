@@ -4,7 +4,7 @@ This project analyzes employee attrition using HR workforce data to understand t
 
 The repository includes a Python-based attrition analysis, a Streamlit dashboard, and supporting documentation built around the employee attrition dataset. It is designed as a practical portfolio project for HR and workforce analytics work.
 
-## 📊 Dashboard Preview
+## 📊 Live Dashboard
 
 https://ashishdangwal07-hr-attrition-dashboard-app-wbew2y.streamlit.app/
 
@@ -39,6 +39,7 @@ Based on the existing dataset and project analysis:
 - Human Resources shows an observed attrition rate of about 19.0%.
 - Sales Representative is the highest-risk job role in the dataset, with an observed attrition rate of about 39.8%.
 - Employees working overtime had a higher observed attrition rate of about 30.5%.
+- Employees with 0-1 year at the company had an observed attrition rate of about 34.9%.
 - Employees who left had a lower average monthly income (approximately $4,787) than employees who stayed (approximately $6,833).
 
 These findings are based on observed patterns in the dataset and should be interpreted as business insights, not proof of causation.
@@ -46,6 +47,7 @@ These findings are based on observed patterns in the dataset and should be inter
 
 ## 📂 Project Structure
 
+```
 HR-ATTRITION-DASHBOARD/
 ├── .streamlit/
 │   └── config.toml
@@ -63,9 +65,8 @@ HR-ATTRITION-DASHBOARD/
 ├── tests/
 │   └── test_analysis.py
 ├── README.md
-├── screenshots/
-│   └── dashboard-preview.png  (add the project screenshot here)
 └── .gitignore
+```
 
 ## 👨‍💻 Skills Demonstrated
 
@@ -83,4 +84,4 @@ HR-ATTRITION-DASHBOARD/
 - Basic Predictive Analytics
 - Git and GitHub
 
-This project demonstrates a practical HR analytics workflow using real employee attrition data and a dashboard-focused portfolio approach.
+This project demonstrates an HR analytics workflow using the fictional IBM HR Attrition sample dataset.
